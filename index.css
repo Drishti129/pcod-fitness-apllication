@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Add your custom fonts here too */
+body {
+  font-family: 'Poppins', sans-serif;
+  @apply bg-white;
+}

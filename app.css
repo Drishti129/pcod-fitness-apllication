@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --pcos-red: #D00000;
+  --pcos-pink: #FF4D6D;
+  --pcos-soft-pink: #FFF0F3;
+  --pcos-white: #FFFFFF;
+}
+
+body {
+  margin: 0;
+  font-family: 'Poppins', 'Quicksand', sans-serif;
+  background-color: var(--pcos-white);
+  color: #333;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom Gradient Background for Buttons */
+.btn-gradient {
+  background: linear-gradient(135deg, var(--pcos-pink) 0%, var(--pcos-red) 100%);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-gradient:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(208, 0, 0, 0.3);
+}
+
+.btn-gradient:active {
+  transform: translateY(0);
+}
+
+/* Glassmorphism Effect for Cards */
+.glass-card {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 77, 109, 0.1);
+}
+
+/* Animated Progress Bar */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.progress-shimmer {
+  background: linear-gradient(90deg, 
+    var(--pcos-red) 0%, 
+    var(--pcos-pink) 50%, 
+    var(--pcos-red) 100%);
+  background-size: 200% 100%;
+  animation: shimmer 3s infinite linear;
+}
+
+/* Interactive Card Pulse */
+.card-hover-effect {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card-hover-effect:hover {
+  border-color: var(--pcos-pink);
+  transform: scale(1.02);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--pcos-soft-pink);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--pcos-pink);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--pcos-red);
+}
